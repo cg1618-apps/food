@@ -6,6 +6,7 @@ in `notes/`.
 
 | Page | What it holds |
 | --- | --- |
+| `features.md` | What the app is for and what each built feature does. |
 | `data-model.md` | The tables, what each column is for, and why deletion behaves differently per relationship. |
 | `api.md` | The routes, the read/write split that Cloudflare Access gates, the error shape, and which status a constraint violation answers. |
 | `deployment.md` | How a deploy runs, what a rollback costs as data, and where the dumps are. What `bin/rollback` points at when it freezes. |
